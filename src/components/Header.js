@@ -17,6 +17,11 @@ const Header = () => {
                         <li className='text-[#808080]'><i className="fa-brands fa-facebook-f text-[#808080]"></i> FACEBOOK: <a className='text-[#996633]' href="https://www.facebook.com/1309kimoanh" title="Oanh Vũ Spa"> Oanh Vũ Spa & Nail </a></li>
                         <li className='text-[#808080]'><i className="fa-solid fa-clock text-[#808080]"></i> GIỜ LÀM VIỆC: <span className='text-[#996633]'> 8h30 - 21h30 </span></li>
                     </ul>
+
+                    <p className='lg:hidden text-[#000] mx-auto'>
+                        OanhVuSpa kính chào quý khách!
+                    </p>
+
                     <ul className='hidden lg:flex gap-4 ml-auto mx-3'>
                         <li>
                             <a href="https://www.facebook.com/1309kimoanh" target="_blank" className='text-[#808080]'><i className="fa-brands fa-facebook-f"></i></a>
