@@ -3,11 +3,11 @@ import React from "react";
 const Footer = () => {
     return(
         <footer className="bg-customBrown text-white py-10">
-            <div className="container mx-auto flex justify-between">
+            <div className="container mx-auto flex flex-col md:flex-row justify-between gap-10">
                 {/* Cột 1 */}
                 <div className="flex-1">
                     <h3 className="text-lg font-bold mb-4">LIÊN HỆ VỚI CHÚNG TÔI</h3>
-                    <ul className="text-left space-y-2  ml-[56px]">
+                    <ul className="text-left space-y-2 ml-[56px]">
                         <li className="flex items-center"><i className="fa fa-phone mr-2"></i>Phone: 093 596 35 94</li>
                         <li className="flex items-center"><i className="fa fa-envelope mr-2"></i>Email: kimoanhvothi738@gmail.com</li>
                         <li className="flex items-center"><i className="fa fa-globe mr-2"></i><a href="#" className="">Web: https://oanhvuspa.vn/</a></li>
@@ -41,7 +41,6 @@ const Footer = () => {
                             data-adapt-container-width="false" data-hide-cover="false"
                             data-show-facepile="false">
                         <blockquote cite="https://www.facebook.com/1309kimoanh" 
-
                             className="fb-xfbml-parse-ignore"><a
                                 href="https://www.facebook.com/1309kimoanh">Oanh Vũ Spa &amp; Nail</a>
                         </blockquote>
