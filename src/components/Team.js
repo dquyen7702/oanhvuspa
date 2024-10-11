@@ -15,7 +15,7 @@ const Team = () => {
               <h2 className="mb-3 text-3xl font-bold leading-[1.2] text-dark sm:text-4xl md:text-[40px]">
               Đội ngũ tuyệt vời của chúng tôi
               </h2>
-              <p className="text-base text-body-color dark:text-dark-6">
+              <p className="text-base text-body-color dark:text-dark-6 ml-5 mr-5">
               Chúng tôi là một đội ngũ chuyên nghiệp, tận tâm và giàu kinh nghiệm trong ngành làm đẹp và chăm sóc sức khỏe. Mỗi thành viên trong đội ngũ đều được đào tạo bài bản và có chứng chỉ chuyên môn, cam kết mang đến cho bạn những trải nghiệm thư giãn và phục hồi tuyệt vời nhất.
               </p>
             </div>
