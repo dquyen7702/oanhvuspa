@@ -6,7 +6,7 @@ import imgchamsoda from "../assets/images/img-chamsoda.png"
 const ServiceHighlightSection = () => {
   return (
     <>
-      <section className="bg-gray-2 pb-5 pt-10 dark:bg-dark lg:pb-[30px] lg:pt-[60px]">
+      <section className="bg-gray-2 pb-0 pt-10 dark:bg-dark lg:pb-[0px] lg:pt-[60px]">
         <div className="container">
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             <SingleCard
