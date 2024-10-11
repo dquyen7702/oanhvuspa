@@ -34,7 +34,7 @@ const Footer = () => {
 
                 {/* Cột 2 */}
                 <div className="flex-1">
-                    <h3 className="text-lg font-bold mb-4">KẾT NỐI VỚI CHÚNG TÔI</h3>
+                    <h3 className="text-lg font-bold mb-4">FANPAGE CỦA CHÚNG TÔI</h3>
                     <aside className="widget widget_facebook">
                         <div className="fb-page" data-href="https://www.facebook.com/1309kimoanh"
                             data-tabs="timeline" data-width="400" data-height="250" data-small-header="false"
