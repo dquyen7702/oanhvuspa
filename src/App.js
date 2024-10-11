@@ -8,6 +8,7 @@ import About from './components/About';
 import Team from './components/Team';
 import Pricing from './components/Pricing';
 import Testimonial from './components/Testimonial';
+import Newsletter from './components/Newsletter';
 
 
 import Footer from './components/Footer';
@@ -23,10 +24,10 @@ function App() {
       <Team />
       <Pricing />
       <Testimonial />
+      <Newsletter />
+
 
       <Footer />
-      
-      
     </div>
   );
 }
