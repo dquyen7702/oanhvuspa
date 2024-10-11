@@ -6,6 +6,9 @@ import HeroSection from './components/HeroSection'
 import ServiceHighlightSection from './components/ServiceHighlightSection'
 import About from './components/About';
 import Team from './components/Team';
+import Pricing from './components/Pricing';
+import Testimonial from './components/Testimonial';
+
 
 import Footer from './components/Footer';
 
@@ -18,6 +21,8 @@ function App() {
       <ServiceHighlightSection />
       <About />
       <Team />
+      <Pricing />
+      <Testimonial />
 
       <Footer />
       

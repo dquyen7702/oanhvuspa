@@ -623,7 +623,7 @@ const About = () => {
                     <p className="mb-8 text-base text-body-color dark:text-dark-6 text-left">
                     Tại OanhVuSpa&Nail, chúng tôi không chỉ mang đến các dịch vụ làm đẹp toàn diện mà còn tạo ra không gian thư giãn và chăm sóc đặc biệt cho mỗi khách hàng. Với sự tận tâm và chuyên nghiệp, chúng tôi luôn lắng nghe nhu cầu của bạn để mang lại những trải nghiệm tuyệt vời và kết quả như mong đợi. Hãy đến và cảm nhận sự thay đổi rõ rệt với các dịch vụ chất lượng cao và phong cách phục vụ chu đáo tại spa của chúng tôi.
                     </p>
-                    <a href="#" 
+                    <a href="#"     
                         className="px-5 py-2.5 rounded-lg text-white text-sm tracking-wider font-medium border border-current outline-none bg-gradient-to-tr hover:bg-gradient-to-tl from-orange-700 to-orange-300">
                         Liên hệ ngay!
                     </a>
