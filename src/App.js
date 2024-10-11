@@ -5,6 +5,7 @@ import Header from './components/Header';
 import HeroSection from './components/HeroSection'
 import ServiceHighlightSection from './components/ServiceHighlightSection'
 import About from './components/About';
+import Team from './components/Team';
 
 import Footer from './components/Footer';
 
@@ -16,6 +17,7 @@ function App() {
       <HeroSection />
       <ServiceHighlightSection />
       <About />
+      <Team />
 
       <Footer />
       

@@ -6,7 +6,7 @@ import about3 from "../assets/images/about3.jpg"
 const About = () => {
   return (
     <>
-      <section className="overflow-hidden pt-0 pb-12 lg:pt-[0px] lg:pb-[30px] bg-white dark:bg-dark">
+      <section className="overflow-hidden pl-5 pr-5 pt-0 pb-12 lg:pt-[0px] lg:pb-[30px] bg-white dark:bg-dark">
         <div className="container mx-auto">
           <div className="flex flex-wrap items-center justify-between -mx-4">
             <div className="w-full px-4 lg:w-6/12">
