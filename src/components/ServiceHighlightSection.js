@@ -6,7 +6,7 @@ import imgchamsoda from "../assets/images/img-chamsoda.png"
 const ServiceHighlightSection = () => {
   return (
     <>
-      <section className="bg-gray-2 pb-10 pt-5 dark:bg-dark lg:pb-[60px] lg:pt-[60px]">
+      <section className="bg-gray-2 pb-5 pt-10 dark:bg-dark lg:pb-[30px] lg:pt-[60px]">
         <div className="container">
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             <SingleCard
@@ -15,19 +15,19 @@ const ServiceHighlightSection = () => {
               titleHref="/#"
               btnHref="/#"
               CardDescription="Giúp bạn lấy lại làn da mịn màng, tươi trẻ và tự tin. Với liệu trình hiện đại, an toàn và được thực hiện bởi đội ngũ chuyên gia giàu kinh nghiệm, chúng tôi cam kết mang đến hiệu quả tối ưu trong việc cải thiện làn da, xóa mờ khuyết điểm và khôi phục sự rạng rỡ cho bạn."
-              Button="View Details"
+              Button="Xem chi tiết"
             />
             <SingleCard
               image={imglamtrang}
               CardTitle="Tắm trắng Face - Tẩy da chết - Body"
               CardDescription="Mang đến cho bạn làn da sáng mịn. Với quy trình chăm sóc da toàn diện, kết hợp các liệu trình hiện đại và an toàn, chúng tôi giúp làm sạch sâu, loại bỏ tế bào chết và nuôi dưỡng làn da khỏe mạnh, mịn màng, mang lại cảm giác thư giãn và tươi mới cho cơ thể bạn."
-              Button="View Details"
+              Button="Xem chi tiết"
             />
             <SingleCard
               image={imgchamsoda}
               CardTitle="Dịch vụ Phục hồi da - Căng Bóng"
               CardDescription="tái tạo và nuôi dưỡng làn da từ bên trong, mang lại vẻ căng mịn, sáng khỏe và tươi trẻ tự nhiên. Với công nghệ tiên tiến và liệu trình chăm sóc đặc biệt, chúng tôi cam kết cải thiện độ đàn hồi, làm mờ nếp nhăn và phục hồi độ ẩm cho làn da, giúp bạn tự tin tỏa sáng với vẻ ngoài rạng rỡ."
-              Button="View Details"
+              Button="Xem chi tiết"
             />
           </div>
         </div>
