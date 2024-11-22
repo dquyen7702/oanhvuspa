@@ -9,7 +9,7 @@ const Pricing = () => {
             <div className="mx-auto mb-[60px] max-w-[510px] text-center">
               
               <h2 className="mb-3 text-3xl font-bold leading-[1.208] text-dark sm:text-4xl md:text-[40px]">
-                Các gói của chúng tôi
+                Các dịch vụ của chúng tôi
               </h2>
               <p className="text-base text-body-color dark:text-dark-6">
                 Chúng tôi cung cấp các gói dịch vụ chăm sóc da và cơ thể từ cơ bản đến chuyên sâu, mang lại sự thư giãn và hiệu quả tối ưu.
@@ -22,8 +22,8 @@ const Pricing = () => {
           <div className="-mx-4 flex flex-wrap">
             <PricingCard
               type="Chăm sóc da cơ bản"
-              price="750k"
-              subscription="5 Buổi"
+              service="Basic"
+              subscription=""
               description="Gói chăm sóc da cơ bản giúp làm sạch sâu, tái tạo làn da, mang lại vẻ tươi trẻ và rạng rỡ tự nhiên,cung cấp độ ẩm cần thiết cho da."
               buttonText="Đăng ký ngay!"
             >
@@ -36,8 +36,8 @@ const Pricing = () => {
             </PricingCard>
             <PricingCard
               type="Chăm sóc da chuyên sâu"
-              price="1.490k"
-              subscription="5 Buổi"
+              service="Advanced"
+              subscription=""
               description="Chăm sóc da chuyên sâu tập trung vào việc cải thiện cấu trúc da, giảm mụn, thâm nám, và tái tạo làn da khỏe mạnh, rạng rỡ."
               buttonText="Đăng ký ngay!"
               active
@@ -51,8 +51,8 @@ const Pricing = () => {
             </PricingCard>
             <PricingCard
               type="Chăm sóc đặc biệt thư giản"
-              price="6.490k"
-              subscription="5 Buổi"
+              service="Premium"
+              subscription=""
               description="Gói Chăm sóc đặc biệt thư giãn giúp giảm căng thẳng, phục hồi năng lượng với liệu pháp massage, xông hơi và đắp mặt nạ."
               buttonText="Đăng ký ngay!"
             >
@@ -75,7 +75,7 @@ export default Pricing;
 const PricingCard = ({
   children,
   description,
-  price,
+  service,
   type,
   subscription,
   buttonText,
@@ -88,10 +88,10 @@ const PricingCard = ({
           <span className="mb-3 block text-lg font-semibold text-[#996633] text-left">
             {type}
           </span>
-          <h2 className="mb-5 text-[42px] font-bold text-left ">
-            {price}
+          <h2 className="mb-5 text-[42px] font-bold text-left text-[#f6921a] ">
+            {service}
             <span className="text-base font-medium text-body-color dark:text-dark-6 text-left">
-              / {subscription}
+              {subscription}
             </span>
           </h2>
           <p className="mb-8 border-b border-stroke pb-8 text-base text-body-color dark:border-dark-3 dark:text-dark-6 text-left">
@@ -102,7 +102,7 @@ const PricingCard = ({
             href="/#"
             className={` ${
               active
-                ? "block w-full rounded-md border border-primary bg-primary p-3 text-center text-base font-medium transition bg-[#996633] hover:bg-[#f6921a] hover:text-[#fff]"
+                ? "block w-full rounded-md border border-primary bg-primary p-3 text-center text-base font-medium transition bg-[#996633    ] hover:bg-[#f6921a] hover:text-[#fff]"
                 : "block w-full rounded-md border border-stroke bg-transparent p-3 text-center text-base font-medium text-primary transition hover:border-primary hover:bg-[#f6921a] hover:text-[#fff] "
             } `}
           >

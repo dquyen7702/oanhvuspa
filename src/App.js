@@ -7,7 +7,6 @@ import ServiceHighlightSection from './components/ServiceHighlightSection'
 import About from './components/About';
 import Team from './components/Team';
 import Pricing from './components/Pricing';
-import Testimonial from './components/Testimonial';
 import Newsletter from './components/Newsletter';
 
 
@@ -22,12 +21,11 @@ function App() {
       <ServiceHighlightSection />
       <About />
       <Team />
-      <Pricing />
-      <Testimonial />
+      <Pricing /> 
       <Newsletter />
 
-
       <Footer />
+      
     </div>
   );
 }

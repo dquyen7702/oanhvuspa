@@ -25,7 +25,7 @@ const Team = () => {
             profession="Quản lý | Chuyên gia Spa"
             imageSrc={team01}
           />
-          <TeamCard
+          {/* <TeamCard
             name="Coriss Ambady"
             profession="Web Developer"
             imageSrc="https://i.ibb.co/8P6cvVy/image-01-1.jpg"
@@ -39,7 +39,7 @@ const Team = () => {
             name="Coriss Ambady"
             profession="Web Developer"
             imageSrc="https://i.ibb.co/yVVT0Dp/image-02-2.jpg"
-          />
+          /> */}
         </div>
       </div>
     </section>
@@ -183,7 +183,7 @@ const TeamCard = ({ imageSrc, name, profession }) => {
                       <circle
                         cx="6.39669"
                         cy="7.28077"
-                        r="0.f6921a"
+                        r="0.646687"
                         transform="rotate(-90 6.39669 7.28077)"
                         fill="#3056D3"
                       />
