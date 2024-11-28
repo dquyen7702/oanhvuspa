@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import React, { useState } from 'react';
 import logo from '../assets/images/logo.png';
 
@@ -52,10 +53,10 @@ const Header = () => {
                     {/* Menu cho màn hình lớn */}
                     <ul className='hidden lg:flex h-[70px] gap-6 ml-auto mx-3 items-center'>
                         <li className='hover:bg-[#CD853F] p-2 rounded'>
-                            <a href="#" className='text-[#ffffff] text-[300]'>TRANG CHỦ</a>
+                            <Link to="/" className='text-[#ffffff] text-[300]'>TRANG CHỦ</Link>
                         </li>
                         <li className='hover:bg-[#CD853F] p-2 rounded'>
-                            <a href="#" className='text-[#ffffff] text-[300]'>GIỚI THIỆU</a>
+                            <Link to="/GioiThieu" className='text-[#ffffff] text-[300]'>GIỚI THIỆU</Link>
                         </li>
                         <li className='hover:bg-[#CD853F] p-2 rounded'>
                             <a href="#" className='text-[#ffffff] text-[300]'>DỊCH VỤ</a>

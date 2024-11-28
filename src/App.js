@@ -1,30 +1,23 @@
-import logo from './logo.svg';
+import { Routes, Route } from 'react-router-dom';
 import './App.css';
 import React from 'react';
 import Header from './components/Header';
-import HeroSection from './components/HeroSection'
-import ServiceHighlightSection from './components/ServiceHighlightSection'
-import About from './components/About';
-import Team from './components/Team';
-import Pricing from './components/Pricing';
-import Newsletter from './components/Newsletter';
-
-
 import Footer from './components/Footer';
+import Home from './pages/Home';
+import GioiThieu from './pages/GioiThieu'
 
 
 function App() {
   return (
     <div className="App">
       <Header />
-      <HeroSection />
-      <ServiceHighlightSection />
-      <About />
-      <Team />
-      <Pricing /> 
-      <Newsletter />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/GioiThieu" element={<GioiThieu />} />
 
+      </Routes>
       <Footer />
+      
       
     </div>
   );
